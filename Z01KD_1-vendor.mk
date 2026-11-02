@@ -21,7 +21,6 @@ PRODUCT_COPY_FILES += \
     vendor/asus/Z01KD_1/proprietary/etc/cne/SwimConfig.xml:system/etc/cne/SwimConfig.xml \
     vendor/asus/Z01KD_1/proprietary/etc/cne/andsfCne.xml:system/etc/cne/andsfCne.xml \
     vendor/asus/Z01KD_1/proprietary/etc/dpm/dpm.conf:system/etc/dpm/dpm.conf \
-    vendor/asus/Z01KD_1/proprietary/etc/init/dpmd.rc:system/etc/init/dpmd.rc \
     vendor/asus/Z01KD_1/proprietary/etc/init/wfdservice.rc:system/etc/init/wfdservice.rc.disabled \
     vendor/asus/Z01KD_1/proprietary/etc/perf/whitelistedapps.xml:system/etc/perf/whitelistedapps.xml \
     vendor/asus/Z01KD_1/proprietary/etc/permissions/audiosphere.xml:system/etc/permissions/audiosphere.xml \
