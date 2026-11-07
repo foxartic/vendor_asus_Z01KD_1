@@ -39,7 +39,6 @@ PRODUCT_COPY_FILES += \
     vendor/asus/Z01KD_1/proprietary/etc/permissions/qti_libpermissions.xml:system/etc/permissions/qti_libpermissions.xml \
     vendor/asus/Z01KD_1/proprietary/etc/permissions/qti_permissions.xml:system/etc/permissions/qti_permissions.xml \
     vendor/asus/Z01KD_1/proprietary/etc/permissions/telephonyservice.xml:system/etc/permissions/telephonyservice.xml \
-    vendor/asus/Z01KD_1/proprietary/etc/sysconfig/qti_whitelist.xml:system/etc/sysconfig/qti_whitelist.xml \
     vendor/asus/Z01KD_1/proprietary/etc/wfdconfig.xml:system/etc/wfdconfig.xml \
     vendor/asus/Z01KD_1/proprietary/etc/wfdconfig_720.xml:system/etc/wfdconfig_720.xml \
     vendor/asus/Z01KD_1/proprietary/etc/wfdconfig_MI.xml:system/etc/wfdconfig_MI.xml \
