@@ -1,5 +1,5 @@
-// The Qualcomm telephony/DPM blobs (dpmserviceapp, qcrilmsgtunnel) reference
-// these classes directly, with no <uses-library> in their manifests, so the
+// The Qualcomm telephony blobs (qcrilmsgtunnel) reference
+// the DPM/izat classes directly, with no <uses-library> in their manifests, so the
 // jars have to sit on the boot classpath. build/make/core/java.mk refuses any
 // PRODUCT_BOOT_JARS entry defined in an Android.mk, which is why the same list
 // could not be baked on Android 10. On Android 11 the boot image is assembled

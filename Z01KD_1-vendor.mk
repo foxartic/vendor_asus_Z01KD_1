@@ -3420,7 +3420,6 @@ PRODUCT_PACKAGES += \
     imssettings \
     uceShimService \
     CNEService \
-    dpmserviceapp \
     qcrilmsgtunnel \
     TimeService \
     colorservice \

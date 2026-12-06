@@ -191,7 +191,6 @@ lib64/libwfduibcsrcinterface.so
 lib64/libxt_native.so
 lib64/vendor.qti.esepowermanager@1.0.so
 priv-app/CNEService/CNEService.apk
-priv-app/dpmserviceapp/dpmserviceapp.apk
 priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk
 vendor/app/TimeService/TimeService.apk
 vendor/app/colorservice/colorservice.apk
