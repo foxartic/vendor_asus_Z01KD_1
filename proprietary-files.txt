@@ -22,12 +22,10 @@ app/datastatusnotification/datastatusnotification.apk
 app/embms/embms.apk
 app/imssettings/imssettings.apk
 app/uceShimService/uceShimService.apk
-bin/dpmd
 bin/wfdservice
 etc/cne/SwimConfig.xml
 etc/cne/andsfCne.xml
 etc/dpm/dpm.conf
-etc/init/dpmd.rc
 etc/init/wfdservice.rc
 etc/perf/whitelistedapps.xml
 etc/permissions/audiosphere.xml
