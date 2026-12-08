@@ -3418,7 +3418,6 @@ PRODUCT_PACKAGES += \
     datastatusnotification \
     embms \
     imssettings \
-    ims \
     uceShimService \
     CNEService \
     qcrilmsgtunnel \
